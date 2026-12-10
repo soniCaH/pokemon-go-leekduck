@@ -8,8 +8,8 @@ BEGIN:VEVENT
 SUMMARY:⭐ Dynamax Deino during Max Monday
 DTSTART;TZID=Europe/Brussels:20261207T060000
 DTEND;TZID=Europe/Brussels:20261207T210000
-DTSTAMP:20261209T194013Z
-UID:2026-12-07T06:00:00+01:00-5278261426486319455@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-07T06:00:00+01:00--7089989150977515821@leekduck-calendar
 DESCRIPTION:Dynamax Deino may appear in Max Battles fromDecember 7\, 2026t
  hroughDecember 13\, 2026.\n\nThese Dynamax Pokémon may appear in Max Batt
  les throughout Daydream Destinations. Max Battles will be available from 6
@@ -35,8 +35,8 @@ SUMMARY:📅 Great League: Mega Edition\, Ultra League: Mega Edition\, and
   Master League: Mega Edition | Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20261201T220000
 DTEND;TZID=Europe/Brussels:20261208T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-01T22:00:00+01:00-4575414385566018429@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-01T22:00:00+01:00--61312233734956568@leekduck-calendar
 DESCRIPTION:The Great League: Mega Edition\, Ultra League: Mega Edition\, 
  and Master League: Mega Edition will run from December 1\, 2026\, at 1:00 
  p.m. to December 8\, 2026\, at 1:00 p.m. PT.\n\nTrainers will also receive
@@ -66,8 +66,8 @@ BEGIN:VEVENT
 SUMMARY:💫 Mega Slowbro in Mega Raids
 DTSTART;TZID=Europe/Brussels:20261202T060000
 DTEND;TZID=Europe/Brussels:20261208T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-02T06:00:00+01:00-1724802699235914618@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-02T06:00:00+01:00--8300387080176599525@leekduck-calendar
 DESCRIPTION:Mega Slowbro will be in Mega Raids from December 2\, 2026 at 6
   am to December 8\, 2026 at 10 pm local time.\n\nRaid bosses change at 6:0
  0 a.m. local time.\n\nMore info: https://leekduck.com/events/mega-slowbro-
@@ -89,8 +89,8 @@ BEGIN:VEVENT
 SUMMARY:⚔️ Regidrago in 5-star Raid Battles
 DTSTART;TZID=Europe/Brussels:20261202T060000
 DTEND;TZID=Europe/Brussels:20261208T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-02T06:00:00+01:00--228306936547578763@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-02T06:00:00+01:00--4946970749515760718@leekduck-calendar
 DESCRIPTION:Regidrago will be in five-star raid battles from December 2\, 
  2026 to December 8\, 2026.\n\nRaid bosses change at 6:00 a.m. local time.\
  n\nThere will also be a Raid Hour featuring Regidrago from 6:00 p.m. to 7:
@@ -117,8 +117,8 @@ SUMMARY:⏰ Latias\, Latios\, Heatran\, Cobalion\, Terrakion\, Virizion\,
  Regieleki\, and Regidrago Raid Hour
 DTSTART;TZID=Europe/Brussels:20261209T180000
 DTEND;TZID=Europe/Brussels:20261209T190000
-DTSTAMP:20261209T194013Z
-UID:2026-12-09T18:00:00+01:00-3676202357013456818@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-09T18:00:00+01:00-5317220543538626722@leekduck-calendar
 DESCRIPTION:A Raid Hour featuring Latias\, Latios\, Heatran\, Cobalion\, T
  errakion\, Virizion\, Regieleki\, and Regidrago is scheduled from 6:00 p.m
  . to 7:00 p.m. local time. During this hour there will be an increased num
@@ -137,8 +137,8 @@ BEGIN:VEVENT
 SUMMARY:🔦 Starly Spotlight Hour
 DTSTART;TZID=Europe/Brussels:20261210T180000
 DTEND;TZID=Europe/Brussels:20261210T190000
-DTSTAMP:20261209T194013Z
-UID:2026-12-10T18:00:00+01:00--53640186472838140@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-10T18:00:00+01:00-2133337762947945095@leekduck-calendar
 DESCRIPTION:Pokémon Spotlight Hour will feature a different Pokémon and 
  special bonus for one hour at 6:00 p.m. local time.\n\nDecember 10: The fe
  atured Pokémon isStarlyand the special bonus is2× Catch Stardust.\n\nMor
@@ -156,8 +156,8 @@ BEGIN:VEVENT
 SUMMARY:👥 December Community Day 2026
 DTSTART;TZID=Europe/Brussels:20261212T140000
 DTEND;TZID=Europe/Brussels:20261213T170000
-DTSTAMP:20261209T194013Z
-UID:2026-12-12T14:00:00+01:00--6347534962097851676@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-12T14:00:00+01:00--206131268007153655@leekduck-calendar
 DESCRIPTION:Pokémon from Community Days in 2026 return for an end of the 
  year celebration!\n\nThe year is nearly behind us\, which means it’s tim
  e to reflect on all the fun everyone had during this year’s Community Da
@@ -184,8 +184,8 @@ BEGIN:VEVENT
 SUMMARY:🎉 Pokémon Champions Celebration Event 2026
 DTSTART;TZID=Europe/Brussels:20261208T100000
 DTEND;TZID=Europe/Brussels:20261214T200000
-DTSTAMP:20261209T194013Z
-UID:2026-12-08T10:00:00+01:00--5421153902473556479@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-08T10:00:00+01:00-4430742507930051260@leekduck-calendar
 DESCRIPTION:CelebratePokémon Championsin Pokémon GO with the Pokémon Ch
  ampions Celebration Event! Look for event-themed wild encounters\, raids f
  eaturing Pokémon with a Special Background\, an event GO Pass\, and gifts
@@ -211,8 +211,8 @@ BEGIN:VEVENT
 SUMMARY:⭐ Dynamax Eevee during Max Monday
 DTSTART;TZID=Europe/Brussels:20261214T060000
 DTEND;TZID=Europe/Brussels:20261214T210000
-DTSTAMP:20261209T194013Z
-UID:2026-12-14T06:00:00+01:00-3791328497277551995@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-14T06:00:00+01:00-17752507174068039@leekduck-calendar
 DESCRIPTION:Dynamax Eevee may appear in Max Battles fromDecember 14\, 2026
  throughDecember 20\, 2026.\n\nThese Dynamax Pokémon may appear in Max Bat
  tles throughout Daydream Destinations. Max Battles will be available from 
@@ -238,8 +238,8 @@ SUMMARY:📅 Great League: Mega Edition and Mountain Cup: Great League Edi
  tion | Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20261208T220000
 DTEND;TZID=Europe/Brussels:20261215T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-08T22:00:00+01:00--2790663801613018039@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-08T22:00:00+01:00-4973982044771869577@leekduck-calendar
 DESCRIPTION:The Great League: Mega Edition and Mountain Cup: Great League 
  Edition will run from December 8\, 2026\, at 1:00 p.m. to December 15\, 20
  26\, at 1:00 p.m. PT.\n\nMore info: https://leekduck.com/events/gbl-daydre
@@ -265,8 +265,8 @@ BEGIN:VEVENT
 SUMMARY:💫 Mega Gengar in Mega Raids
 DTSTART;TZID=Europe/Brussels:20261209T060000
 DTEND;TZID=Europe/Brussels:20261215T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-09T06:00:00+01:00--777895520804423844@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-09T06:00:00+01:00--8629075353624210560@leekduck-calendar
 DESCRIPTION:Mega Gengar will be in Mega Raids from December 9\, 2026 at 6 
  am to December 15\, 2026 at 10 pm local time.\n\nRaid bosses change at 6:0
  0 a.m. local time.\n\nMore info: https://leekduck.com/events/mega-gengar-i
@@ -288,8 +288,8 @@ BEGIN:VEVENT
 SUMMARY:⚔️ Pokémon Champions Celebration 5-star Raid Battles
 DTSTART;TZID=Europe/Brussels:20261209T060000
 DTEND;TZID=Europe/Brussels:20261215T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-09T06:00:00+01:00-221474056717949511@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-09T06:00:00+01:00-7382721915219484798@leekduck-calendar
 DESCRIPTION:As part of thePokémon Champions Celebration Event\, Latias\, 
  Latios\, Heatran\, Cobalion\, Terrakion\, Virizion\, Regieleki\, and Regid
  rago will have scheduled appearances in five-star raid battles from Decemb
@@ -321,8 +321,8 @@ BEGIN:VEVENT
 SUMMARY:⏰ Ho-Oh Raid Hour
 DTSTART;TZID=Europe/Brussels:20261216T180000
 DTEND;TZID=Europe/Brussels:20261216T190000
-DTSTAMP:20261209T194013Z
-UID:2026-12-16T18:00:00+01:00-3514821489413047603@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-16T18:00:00+01:00-3241502701940906430@leekduck-calendar
 DESCRIPTION:A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:0
  0 p.m. local time. During this hour there will be an increased number of f
  ive-star raids.\n\nMore info: https://leekduck.com/events/raidhour20261216
@@ -339,8 +339,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Minior Showers: Geminids 2026
 DTSTART;TZID=Europe/Brussels:20261211T170000
 DTEND;TZID=Europe/Brussels:20261216T235900
-DTSTAMP:20261209T194013Z
-UID:2026-12-11T17:00:00+01:00-3358310598171768137@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-11T17:00:00+01:00--7504916481067788566@leekduck-calendar
 DESCRIPTION:Explore by starlight during the Geminids meteor shower for a c
  hance to encounter Minior in Pokémon GO!\n\nThis Minior Shower runs fromD
  ecember 11\, 2026 at 5:00 p.m.toDecember 16\, 2026 at 11:59 p.m. local tim
@@ -363,8 +363,8 @@ BEGIN:VEVENT
 SUMMARY:🔦 Bergmite Spotlight Hour
 DTSTART;TZID=Europe/Brussels:20261217T180000
 DTEND;TZID=Europe/Brussels:20261217T190000
-DTSTAMP:20261209T194013Z
-UID:2026-12-17T18:00:00+01:00-5729711349718659379@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-17T18:00:00+01:00-2326575733518462501@leekduck-calendar
 DESCRIPTION:Pokémon Spotlight Hour will feature a different Pokémon and 
  special bonus for one hour at 6:00 p.m. local time.\n\nDecember 17: The fe
  atured Pokémon isBergmiteand the special bonus is2× Evolution XP.\n\nMor
@@ -382,8 +382,8 @@ BEGIN:VEVENT
 SUMMARY:🎯 Clone Special Raid Day
 DTSTART;TZID=Europe/Brussels:20261219T000000
 DTEND;TZID=Europe/Brussels:20261219T235900
-DTSTAMP:20261209T194013Z
-UID:2026-12-19T00:00:00+01:00--8600338721413573125@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-19T00:00:00+01:00-7981668330612646716@leekduck-calendar
 DESCRIPTION:Armored Mewtwo and Clone Pokémon return during Clone Special 
  Raid Day on December 19\, 2026! This all-day event features Clone Pokémon
   in raids and Armored Mewtwo from 2:00 p.m. to 5:00 p.m. local time.\n\nMo
@@ -406,8 +406,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Choose Your Path: Daydream Destinations (December 15\, 2026)
 DTSTART;TZID=Europe/Brussels:20261215T100000
 DTEND;TZID=Europe/Brussels:20261221T200000
-DTSTAMP:20261209T194013Z
-UID:2026-12-15T10:00:00+01:00--8530741430738579904@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-15T10:00:00+01:00--8052871990013410578@leekduck-calendar
 DESCRIPTION:Choose Your Path Timed Research gives you the freedom to explo
  re Pokémon GO your way during non-event weeks!\n\nDuring a Choose Your Pa
  th Timed Research week\, you’ll be able to select one of three paths:Exp
@@ -435,8 +435,8 @@ BEGIN:VEVENT
 SUMMARY:⭐ Dynamax Alolan Sandshrew during Max Monday
 DTSTART;TZID=Europe/Brussels:20261221T060000
 DTEND;TZID=Europe/Brussels:20261221T210000
-DTSTAMP:20261209T194013Z
-UID:2026-12-21T06:00:00+01:00-7595647432524941735@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-21T06:00:00+01:00--8859964055019979111@leekduck-calendar
 DESCRIPTION:Dynamax Alolan Sandshrew may appear in Max Battles fromDecembe
  r 21\, 2026throughDecember 27\, 2026.\n\nThese Dynamax Pokémon may appear
   in Max Battles throughout Daydream Destinations. Max Battles will be avai
@@ -464,8 +464,8 @@ SUMMARY:📅 Ultra League: Mega Edition and Holiday Cup: Great League Edit
  ion | Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20261215T220000
 DTEND;TZID=Europe/Brussels:20261222T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-15T22:00:00+01:00-6445114933633802775@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-15T22:00:00+01:00-8401691701248032655@leekduck-calendar
 DESCRIPTION:The Ultra League: Mega Edition and Holiday Cup: Great League E
  dition will run from December 15\, 2026\, at 1:00 p.m. to December 22\, 20
  26\, at 1:00 p.m. PT.\n\nMore info: https://leekduck.com/events/gbl-daydre
@@ -491,8 +491,8 @@ BEGIN:VEVENT
 SUMMARY:⚔️ Ho-Oh in 5-star Raid Battles
 DTSTART;TZID=Europe/Brussels:20261216T060000
 DTEND;TZID=Europe/Brussels:20261222T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-16T06:00:00+01:00-2758108043631795433@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-16T06:00:00+01:00--517367954339803013@leekduck-calendar
 DESCRIPTION:Ho-Oh will be in five-star raid battles from December 16\, 202
  6 to December 22\, 2026.\n\nRaid bosses change at 6:00 a.m. local time.\n\
  nThere will also be a Raid Hour featuring Ho-Oh from 6:00 p.m. to 7:00 p.m
@@ -517,8 +517,8 @@ BEGIN:VEVENT
 SUMMARY:💫 Mega Skarmory in Mega Raids
 DTSTART;TZID=Europe/Brussels:20261216T060000
 DTEND;TZID=Europe/Brussels:20261222T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-16T06:00:00+01:00-7324361574568955359@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-16T06:00:00+01:00-5496644032098226584@leekduck-calendar
 DESCRIPTION:Mega Skarmory will be in Mega Raids from December 16\, 2026 at
   6 am to December 22\, 2026 at 10 pm local time.\n\nRaid bosses change at 
  6:00 a.m. local time.\n\nMore info: https://leekduck.com/events/mega-skarm
@@ -540,8 +540,8 @@ BEGIN:VEVENT
 SUMMARY:⏰ Lugia Raid Hour
 DTSTART;TZID=Europe/Brussels:20261223T180000
 DTEND;TZID=Europe/Brussels:20261223T190000
-DTSTAMP:20261209T194013Z
-UID:2026-12-23T18:00:00+01:00-6795133256360153625@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-23T18:00:00+01:00-4186044006429616170@leekduck-calendar
 DESCRIPTION:A Raid Hour featuring Lugia is scheduled from 6:00 p.m. to 7:0
  0 p.m. local time. During this hour there will be an increased number of f
  ive-star raids.\n\nMore info: https://leekduck.com/events/raidhour20261223
@@ -558,8 +558,8 @@ BEGIN:VEVENT
 SUMMARY:🔦 Delibird Spotlight Hour
 DTSTART;TZID=Europe/Brussels:20261224T180000
 DTEND;TZID=Europe/Brussels:20261224T190000
-DTSTAMP:20261209T194013Z
-UID:2026-12-24T18:00:00+01:00-1594417824758884459@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-24T18:00:00+01:00-3570769150850783355@leekduck-calendar
 DESCRIPTION:Pokémon Spotlight Hour will feature a different Pokémon and 
  special bonus for one hour at 6:00 p.m. local time.\n\nDecember 24: The fe
  atured Pokémon isDelibirdand the special bonus is2× Catch XP.\n\nMore in
@@ -577,8 +577,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Chingling Hatch Day
 DTSTART;TZID=Europe/Brussels:20261226T110000
 DTEND;TZID=Europe/Brussels:20261226T170000
-DTSTAMP:20261209T194013Z
-UID:2026-12-26T11:00:00+01:00--1933618399929715370@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-26T11:00:00+01:00-4338895366915479205@leekduck-calendar
 DESCRIPTION:Chingling Hatch Dayfeatures more Chingling hatching from 2 km 
  Eggs and an increased chance of hatching Shiny Chingling!\n\nThe Chingling
   Hatch Day event will take place on December 26\, 2026 from 11 am to 5 pm 
@@ -596,8 +596,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Winter Holiday 2026
 DTSTART;TZID=Europe/Brussels:20261222T100000
 DTEND;TZID=Europe/Brussels:20261228T200000
-DTSTAMP:20261209T194013Z
-UID:2026-12-22T10:00:00+01:00-7358365917684003993@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-22T10:00:00+01:00--7112332097526143391@leekduck-calendar
 DESCRIPTION:Celebrate Winter Holiday with Tangela\, Tangrowth\, Paldean Wo
  oper\, and Clodsire wearing holiday attire! Shiny Rolycoly debuts\, Mega G
  lalie can reach Super Max Level\, and an event GO Pass offers rewards and 
@@ -621,8 +621,8 @@ BEGIN:VEVENT
 SUMMARY:⭐ Dynamax Magikarp during Max Monday
 DTSTART;TZID=Europe/Brussels:20261228T060000
 DTEND;TZID=Europe/Brussels:20261228T210000
-DTSTAMP:20261209T194013Z
-UID:2026-12-28T06:00:00+01:00-1606214649501675368@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-28T06:00:00+01:00-1037641386747464267@leekduck-calendar
 DESCRIPTION:Dynamax Magikarp may appear in Max Battles fromDecember 28\, 2
  026throughJanuary 3\, 2027.\n\nThese Dynamax Pokémon may appear in Max Ba
  ttles throughout Daydream Destinations. Max Battles will be available from
@@ -648,8 +648,8 @@ SUMMARY:📅 Master League: Mega Edition and Holiday Cup: Great League Edi
  tion | Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20261222T220000
 DTEND;TZID=Europe/Brussels:20261229T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-22T22:00:00+01:00--1113909334018435404@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-22T22:00:00+01:00-5513270474286432398@leekduck-calendar
 DESCRIPTION:The Master League: Mega Edition and Holiday Cup: Great League 
  Edition will run from December 22\, 2026\, at 1:00 p.m. to December 29\, 2
  026\, at 1:00 p.m. PT.\n\nTrainers will also receive 4× Stardust from win
@@ -676,8 +676,8 @@ BEGIN:VEVENT
 SUMMARY:⚔️ Lugia in 5-star Raid Battles
 DTSTART;TZID=Europe/Brussels:20261223T060000
 DTEND;TZID=Europe/Brussels:20261229T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-23T06:00:00+01:00--8499894790192924528@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-23T06:00:00+01:00--6507779661359479998@leekduck-calendar
 DESCRIPTION:Lugia will be in five-star raid battles from December 23\, 202
  6 to December 29\, 2026.\n\nRaid bosses change at 6:00 a.m. local time.\n\
  nThere will also be a Raid Hour featuring Lugia from 6:00 p.m. to 7:00 p.m
@@ -702,8 +702,8 @@ BEGIN:VEVENT
 SUMMARY:💫 Mega Glalie in Mega Raids
 DTSTART;TZID=Europe/Brussels:20261223T060000
 DTEND;TZID=Europe/Brussels:20261229T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-23T06:00:00+01:00-3782792551687654545@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-23T06:00:00+01:00-9039362988055655121@leekduck-calendar
 DESCRIPTION:Mega Glalie will be in Mega Raids from December 23\, 2026 at 6
   am to December 29\, 2026 at 10 pm local time.\n\nRaid bosses change at 6:
  00 a.m. local time.\n\nMore info: https://leekduck.com/events/mega-glalie-
@@ -726,8 +726,8 @@ SUMMARY:⏰ Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Lan
  dorus (Therian Forme) Raid Hour
 DTSTART;TZID=Europe/Brussels:20261230T180000
 DTEND;TZID=Europe/Brussels:20261230T190000
-DTSTAMP:20261209T194013Z
-UID:2026-12-30T18:00:00+01:00-3469662470766835984@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-30T18:00:00+01:00--2554926077982893223@leekduck-calendar
 DESCRIPTION:A Raid Hour featuring Tornadus (Therian Forme)\, Thundurus (Th
  erian Forme)\, and Landorus (Therian Forme) is scheduled from 6:00 p.m. to
   7:00 p.m. local time. During this hour there will be an increased number 
@@ -746,8 +746,8 @@ BEGIN:VEVENT
 SUMMARY:🔦 Plusle and Minun Spotlight Hour
 DTSTART;TZID=Europe/Brussels:20261231T180000
 DTEND;TZID=Europe/Brussels:20261231T190000
-DTSTAMP:20261209T194013Z
-UID:2026-12-31T18:00:00+01:00--3006938018259470077@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-31T18:00:00+01:00--2868441754918262519@leekduck-calendar
 DESCRIPTION:Pokémon Spotlight Hour will feature a different Pokémon and 
  special bonus for one hour at 6:00 p.m. local time.\n\nDecember 31: The fe
  atured Pokémon arePlusle and Minunand the special bonus is2× Catch Candy
@@ -766,8 +766,8 @@ BEGIN:VEVENT
 SUMMARY:🔍 Pokémon GO and Duolingo Timed Research
 DTSTART;TZID=Europe/Brussels:20261117T020000
 DTEND;TZID=Europe/Brussels:20261231T235900
-DTSTAMP:20261209T194013Z
-UID:2026-11-17T02:00:00+01:00--317390329576887041@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-11-17T02:00:00+01:00--2470892408222700769@leekduck-calendar
 DESCRIPTION:Pokémon GO and Duolingo are teaming up! Do at least one Duoli
  ngo lesson a day for seven days to earn an offer code for Timed Research i
  n Pokémon GO. Complete the research to earn XP\, Stardust\, and encounter
@@ -795,8 +795,8 @@ BEGIN:VEVENT
 SUMMARY:👥 January Community Day Classic
 DTSTART;TZID=Europe/Brussels:20270102T140000
 DTEND;TZID=Europe/Brussels:20270102T170000
-DTSTAMP:20261209T194013Z
-UID:2027-01-02T14:00:00+01:00--5572183247025322009@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-02T14:00:00+01:00--840064149481986468@leekduck-calendar
 DESCRIPTION:The January Community Day Classic event will take place on Jan
  uary 2\, 2027 from 2 pm to 5 pm. Stay tuned for more details.\n\nMore info
  : https://leekduck.com/events/january-communitydayclassic2027/\n\nData fro
@@ -813,8 +813,8 @@ BEGIN:VEVENT
 SUMMARY:📅 New Year's 2027
 DTSTART;TZID=Europe/Brussels:20261229T100000
 DTEND;TZID=Europe/Brussels:20270104T200000
-DTSTAMP:20261209T194013Z
-UID:2026-12-29T10:00:00+01:00--7106746718555220861@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-29T10:00:00+01:00-1682643940301341172@leekduck-calendar
 DESCRIPTION:Celebrate the start of 2027 with Pokémon GO’s New Year’s 
  event! Choose a branching Timed Research path\, battle costumed Pokémon i
  n one-star raids\, hatch baby Pokémon from 2 km Eggs\, and enjoy a higher
@@ -838,8 +838,8 @@ BEGIN:VEVENT
 SUMMARY:🎫 GO Pass: December
 DTSTART;TZID=Europe/Brussels:20261201T100000
 DTEND;TZID=Europe/Brussels:20270105T100000
-DTSTAMP:20261209T194013Z
-UID:2026-12-01T10:00:00+01:00--8611705443550152408@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-01T10:00:00+01:00--5018734835256476459@leekduck-calendar
 DESCRIPTION:Encounter Kyurem and hatch Eggs with the Timed Incubator in GO
   Pass: December!\n\nThe GO Pass and GO Pass Deluxe for December will be av
  ailable from December 1\, 2026 at 10:00 am to January 5\, 2027 at 10:00 am
@@ -863,8 +863,8 @@ SUMMARY:📅 Great League: Mega Edition\, Ultra League: Mega Edition\, and
   Master League: Mega Edition | Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20261229T220000
 DTEND;TZID=Europe/Brussels:20270105T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-29T22:00:00+01:00-4575414385566018429@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-29T22:00:00+01:00--61312233734956568@leekduck-calendar
 DESCRIPTION:The Great League: Mega Edition\, Ultra League: Mega Edition\, 
  and Master League: Mega Edition will run from December 29\, 2026\, at 1:00
   p.m. to January 5\, 2027\, at 1:00 p.m. PT.\n\nTrainers will also receive
@@ -894,8 +894,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Shadow Dialga in Shadow Raids
 DTSTART;TZID=Europe/Brussels:20261202T060000
 DTEND;TZID=Europe/Brussels:20270105T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-02T06:00:00+01:00-2051995665637218366@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-02T06:00:00+01:00-712851249656573317@leekduck-calendar
 DESCRIPTION:Shadow Dialga will appear in five-star Shadow Raids from Decem
  ber 2\, 2026 to January 5\, 2027.\n\nMore info: https://leekduck.com/event
  s/shadow-dialga-in-shadow-raids-december-2026/\n\nData from LeekDuck.com
@@ -917,8 +917,8 @@ BEGIN:VEVENT
 SUMMARY:💫 Mega Falinks in Mega Raids
 DTSTART;TZID=Europe/Brussels:20261230T060000
 DTEND;TZID=Europe/Brussels:20270105T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-30T06:00:00+01:00--5366053428370415137@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-30T06:00:00+01:00--7307938872958743670@leekduck-calendar
 DESCRIPTION:Mega Falinks will be in Mega Raids from December 30\, 2026 at 
  6 am to January 5\, 2027 at 10 pm local time.\n\nRaid bosses change at 6:0
  0 a.m. local time.\n\nMore info: https://leekduck.com/events/mega-falinks-
@@ -941,8 +941,8 @@ SUMMARY:⚔️ Tornadus\, Thundurus\, and Landorus (Therian Formes) in 5-s
  tar Raid Battles
 DTSTART;TZID=Europe/Brussels:20261230T060000
 DTEND;TZID=Europe/Brussels:20270105T220000
-DTSTAMP:20261209T194013Z
-UID:2026-12-30T06:00:00+01:00--1149425292329590875@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-30T06:00:00+01:00--8231070895753045072@leekduck-calendar
 DESCRIPTION:Tornadus (Therian)\, Thundurus (Therian)\, and Landorus (Theri
  an) will be in five-star raid battles from December 30\, 2026 to January 5
  \, 2027.\n\nRaid bosses change at 6:00 a.m. local time.\n\nThere will also
@@ -971,8 +971,8 @@ BEGIN:VEVENT
 SUMMARY:🎯 Super Mega Raid Day
 DTSTART;TZID=Europe/Brussels:20270109T140000
 DTEND;TZID=Europe/Brussels:20270109T170000
-DTSTAMP:20261209T194013Z
-UID:2027-01-09T14:00:00+01:00-4074314209234371760@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-09T14:00:00+01:00--4116799205193438649@leekduck-calendar
 DESCRIPTION:The Super Mega Raid Day event will take place on January 9\, 2
  027 from 2 pm to 5 pm. Stay tuned for more details.\n\nMore info: https://
  leekduck.com/events/super-mega-raid-day-january-2027/\n\nData from LeekDuc
@@ -990,8 +990,8 @@ SUMMARY:📅 Great League: Mega Edition and Fighting Cup: Great League Edi
  tion | Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20270105T220000
 DTEND;TZID=Europe/Brussels:20270112T220000
-DTSTAMP:20261209T194013Z
-UID:2027-01-05T22:00:00+01:00-8766849421842404289@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-05T22:00:00+01:00--761166146926963216@leekduck-calendar
 DESCRIPTION:The Great League: Mega Edition and Fighting Cup: Great League 
  Edition will run from January 5\, 2027\, at 1:00 p.m. to January 12\, 2027
  \, at 1:00 p.m. PT.\n\nMore info: https://leekduck.com/events/gbl-daydream
@@ -1017,8 +1017,8 @@ BEGIN:VEVENT
 SUMMARY:🔍 adidas × Pokémon Timed Research
 DTSTART;TZID=Europe/Brussels:20260925T100000
 DTEND;TZID=Europe/Brussels:20270115T200000
-DTSTAMP:20261209T194013Z
-UID:2026-09-25T10:00:00+02:00-539731703151915219@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-09-25T10:00:00+02:00-3433036351509882388@leekduck-calendar
 DESCRIPTION:Celebrate the adidas × Pokémon collection with Timed Researc
  h at participating adidas and retail stores worldwide!\n\nResearch is avai
  lable startingSeptember 25\, 2026\, at 10:00 a.m. local time\, throughJanu
@@ -1042,8 +1042,8 @@ BEGIN:VEVENT
 SUMMARY:👥 January Community Day
 DTSTART;TZID=Europe/Brussels:20270116T140000
 DTEND;TZID=Europe/Brussels:20270116T170000
-DTSTAMP:20261209T194013Z
-UID:2027-01-16T14:00:00+01:00--4497697099449086265@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-16T14:00:00+01:00--8355473519604457891@leekduck-calendar
 DESCRIPTION:The January Community Day event will take place on January 16\
  , 2027 from 2 pm to 5 pm. Stay tuned for more details.\n\nMore info: https
  ://leekduck.com/events/january-communityday2027/\n\nData from LeekDuck.com
@@ -1059,8 +1059,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Choose Your Path: Daydream Destinations (January 12\, 2027)
 DTSTART;TZID=Europe/Brussels:20270112T100000
 DTEND;TZID=Europe/Brussels:20270118T200000
-DTSTAMP:20261209T194013Z
-UID:2027-01-12T10:00:00+01:00--7344581052314104419@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-12T10:00:00+01:00-1044179479081384544@leekduck-calendar
 DESCRIPTION:Choose Your Path Timed Research gives you the freedom to explo
  re Pokémon GO your way during non-event weeks!\n\nDuring a Choose Your Pa
  th Timed Research week\, you’ll be able to select one of three paths:Exp
@@ -1089,8 +1089,8 @@ SUMMARY:📅 Ultra League: Mega Edition and Jungle Cup: Great League Editi
  on | Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20270112T220000
 DTEND;TZID=Europe/Brussels:20270119T220000
-DTSTAMP:20261209T194013Z
-UID:2027-01-12T22:00:00+01:00--8487073204325800502@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-12T22:00:00+01:00-5587223977417403676@leekduck-calendar
 DESCRIPTION:The Ultra League: Mega Edition and Jungle Cup: Great League Ed
  ition will run from January 12\, 2027\, at 1:00 p.m. to January 19\, 2027\
  , at 1:00 p.m. PT.\n\nMore info: https://leekduck.com/events/gbl-daydream-
@@ -1116,8 +1116,8 @@ BEGIN:VEVENT
 SUMMARY:⭐ Max Battle Day
 DTSTART;TZID=Europe/Brussels:20270123T140000
 DTEND;TZID=Europe/Brussels:20270123T170000
-DTSTAMP:20261209T194013Z
-UID:2027-01-23T14:00:00+01:00-605219458280494957@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-23T14:00:00+01:00-2003604687785469827@leekduck-calendar
 DESCRIPTION:The Max Battle Day event will take place on January 23\, 2027 
  from 2 pm to 5 pm. Stay tuned for more details.\n\nMore info: https://leek
  duck.com/events/max-battle-day-january-2027/\n\nData from LeekDuck.com
@@ -1134,8 +1134,8 @@ SUMMARY:📅 Master League: Mega Edition and Master League | Daydream Dest
  inations
 DTSTART;TZID=Europe/Brussels:20270119T220000
 DTEND;TZID=Europe/Brussels:20270126T220000
-DTSTAMP:20261209T194013Z
-UID:2027-01-19T22:00:00+01:00-4943901368464469331@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-19T22:00:00+01:00--9013152555101752547@leekduck-calendar
 DESCRIPTION:The Master League: Mega Edition and Master League will run fro
  m January 19\, 2027\, at 1:00 p.m. to January 26\, 2027\, at 1:00 p.m. PT.
  \n\nTrainers will also receive 4× Stardust from win rewards (this does no
@@ -1162,8 +1162,8 @@ BEGIN:VEVENT
 SUMMARY:🎯 Super Mega Raid Day
 DTSTART;TZID=Europe/Brussels:20270130T140000
 DTEND;TZID=Europe/Brussels:20270130T170000
-DTSTAMP:20261209T194013Z
-UID:2027-01-30T14:00:00+01:00-4074314209234371760@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-30T14:00:00+01:00--4116799205193438649@leekduck-calendar
 DESCRIPTION:The Super Mega Raid Day event will take place on January 30\, 
  2027 from 2 pm to 5 pm. Stay tuned for more details.\n\nMore info: https:/
  /leekduck.com/events/super-mega-raid-day-january-30-2027/\n\nData from Lee
@@ -1180,8 +1180,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Choose Your Path: Daydream Destinations (January 26\, 2027)
 DTSTART;TZID=Europe/Brussels:20270126T100000
 DTEND;TZID=Europe/Brussels:20270201T200000
-DTSTAMP:20261209T194013Z
-UID:2027-01-26T10:00:00+01:00-4606167211640937388@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-26T10:00:00+01:00-6081423034557214120@leekduck-calendar
 DESCRIPTION:Choose Your Path Timed Research gives you the freedom to explo
  re Pokémon GO your way during non-event weeks!\n\nDuring a Choose Your Pa
  th Timed Research week\, you’ll be able to select one of three paths:Exp
@@ -1210,8 +1210,8 @@ SUMMARY:📅 Great League: Mega Edition\, Ultra League: Mega Edition\, and
   Master League: Mega Edition | Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20270126T220000
 DTEND;TZID=Europe/Brussels:20270202T220000
-DTSTAMP:20261209T194013Z
-UID:2027-01-26T22:00:00+01:00-4575414385566018429@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-01-26T22:00:00+01:00--61312233734956568@leekduck-calendar
 DESCRIPTION:The Great League: Mega Edition\, Ultra League: Mega Edition\, 
  and Master League: Mega Edition will run from January 26\, 2027\, at 1:00 
  p.m. to February 2\, 2027\, at 1:00 p.m. PT.\n\nTrainers will also receive
@@ -1241,8 +1241,8 @@ BEGIN:VEVENT
 SUMMARY:👥 February Community Day
 DTSTART;TZID=Europe/Brussels:20270206T140000
 DTEND;TZID=Europe/Brussels:20270206T170000
-DTSTAMP:20261209T194013Z
-UID:2027-02-06T14:00:00+01:00-1540107213007588783@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-06T14:00:00+01:00-6934906194052383958@leekduck-calendar
 DESCRIPTION:The February Community Day event will take place on February 6
  \, 2027 from 2 pm to 5 pm. Stay tuned for more details.\n\nMore info: http
  s://leekduck.com/events/february-communityday2027/\n\nData from LeekDuck.c
@@ -1260,8 +1260,8 @@ SUMMARY:📅 Great League: Mega Edition and Master League | Daydream Desti
  nations
 DTSTART;TZID=Europe/Brussels:20270202T220000
 DTEND;TZID=Europe/Brussels:20270209T220000
-DTSTAMP:20261209T194013Z
-UID:2027-02-02T22:00:00+01:00-3428401331636002036@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-02T22:00:00+01:00--8350746754876574583@leekduck-calendar
 DESCRIPTION:The Great League: Mega Edition and Master League will run from
   February 2\, 2027\, at 1:00 p.m. to February 9\, 2027\, at 1:00 p.m. PT.\
  n\nMore info: https://leekduck.com/events/gbl-daydream-destinations_great-
@@ -1286,8 +1286,8 @@ BEGIN:VEVENT
 SUMMARY:🎯 Raid Day
 DTSTART;TZID=Europe/Brussels:20270213T140000
 DTEND;TZID=Europe/Brussels:20270213T170000
-DTSTAMP:20261209T194013Z
-UID:2027-02-13T14:00:00+01:00-8683011797106472263@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-13T14:00:00+01:00-4815744650372594647@leekduck-calendar
 DESCRIPTION:The Raid Day event will take place on February 13\, 2027 from 
  2 pm to 5 pm. Stay tuned for more details.\n\nMore info: https://leekduck.
  com/events/raid-day-february-2027/\n\nData from LeekDuck.com
@@ -1304,8 +1304,8 @@ SUMMARY:📅 Ultra League: Mega Edition\, Love Cup: Great League Edition\,
   and 2027 GO EUIC Cup | Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20270209T220000
 DTEND;TZID=Europe/Brussels:20270216T220000
-DTSTAMP:20261209T194013Z
-UID:2027-02-09T22:00:00+01:00--8932564552510558714@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-09T22:00:00+01:00--3288839117734228167@leekduck-calendar
 DESCRIPTION:The Ultra League: Mega Edition\, Love Cup: Great League Editio
  n\, and 2027 GO EUIC Cup will run from February 9\, 2027\, at 1:00 p.m. to
   February 16\, 2027\, at 1:00 p.m. PT.\n\nThe following Pokémon will not 
@@ -1333,8 +1333,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Pokémon GO Tour: Alola - Kaohsiung 2027
 DTSTART;TZID=Europe/Brussels:20270219T020000
 DTEND;TZID=Europe/Brussels:20270221T100000
-DTSTAMP:20261209T194013Z
-UID:2027-02-19T02:00:00+01:00-6631166831950558448@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-19T02:00:00+01:00--1896094403988352484@leekduck-calendar
 DESCRIPTION:Pokémon GO Tour returns to celebrate the Alola region from Po
  kémon Sun\, Pokémon Moon\, Pokémon Ultra Sun\, and Pokémon Ultra Moon.
  \n\nDates:February 19–21\, 2027Location:Love River Bay and Pier-2 Art Ce
@@ -1363,8 +1363,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
 DTSTART;TZID=Europe/Brussels:20270219T100000
 DTEND;TZID=Europe/Brussels:20270221T120000
-DTSTAMP:20261209T194013Z
-UID:2027-02-19T10:00:00+01:00--758754394949199902@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-19T10:00:00+01:00-5010049056751449472@leekduck-calendar
 DESCRIPTION:Pokémon GO Tour’s nighttime event is back!Ultra Nightis a t
  icketed evening event that takes place after the daytimePokémon GO Tour: 
  Alola – Kaohsiungexperience\, with special gameplay\, entertainment\, an
@@ -1399,8 +1399,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Pokémon GO Tour: Alola - Los Angeles 2027
 DTSTART;TZID=Europe/Brussels:20270219T180000
 DTEND;TZID=Europe/Brussels:20270222T020000
-DTSTAMP:20261209T194013Z
-UID:2027-02-19T18:00:00+01:00--5624062804002225522@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-19T18:00:00+01:00-4113148026787812470@leekduck-calendar
 DESCRIPTION:Pokémon GO Tour returns to celebrate the Alola region from Po
  kémon Sun\, Pokémon Moon\, Pokémon Ultra Sun\, and Pokémon Ultra Moon.
  \n\nDates:February 19–21\, 2027Location:Rose Bowl Stadium and Brookside 
@@ -1429,8 +1429,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Choose Your Path: Daydream Destinations (February 16\, 2027)
 DTSTART;TZID=Europe/Brussels:20270216T100000
 DTEND;TZID=Europe/Brussels:20270221T200000
-DTSTAMP:20261209T194013Z
-UID:2027-02-16T10:00:00+01:00--8884042032220955883@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-16T10:00:00+01:00-4923028435851220750@leekduck-calendar
 DESCRIPTION:Choose Your Path Timed Research gives you the freedom to explo
  re Pokémon GO your way during non-event weeks!\n\nDuring a Choose Your Pa
  th Timed Research week\, you’ll be able to select one of three paths:Exp
@@ -1458,8 +1458,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
 DTSTART;TZID=Europe/Brussels:20270220T030000
 DTEND;TZID=Europe/Brussels:20270222T050000
-DTSTAMP:20261209T194013Z
-UID:2027-02-20T03:00:00+01:00--7192033830781255246@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-20T03:00:00+01:00-7251282283059967430@leekduck-calendar
 DESCRIPTION:Pokémon GO Tour’s nighttime event is back!Ultra Nightis a t
  icketed evening event that takes place after the daytimePokémon GO Tour: 
  Alola – Los Angelesexperience\, with special gameplay\, entertainment\, 
@@ -1500,8 +1500,8 @@ SUMMARY:📅 Master League: Mega Edition\, Mega Catch Cup: Great League Ed
  ition\, and 2027 GO EUIC Cup | Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20270216T220000
 DTEND;TZID=Europe/Brussels:20270223T220000
-DTSTAMP:20261209T194013Z
-UID:2027-02-16T22:00:00+01:00--6683922085650729938@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-16T22:00:00+01:00-6081761400167865649@leekduck-calendar
 DESCRIPTION:The Master League: Mega Edition\, Mega Catch Cup: Great League
   Edition\, and 2027 GO EUIC Cup will run from February 16\, 2027\, at 1:00
   p.m. to February 23\, 2027\, at 1:00 p.m. PT.\n\nTrainers will also recei
@@ -1533,8 +1533,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Pokémon GO Tour: Alola - Global 2027
 DTSTART;TZID=Europe/Brussels:20270227T100000
 DTEND;TZID=Europe/Brussels:20270228T180000
-DTSTAMP:20261209T194013Z
-UID:2027-02-27T10:00:00+01:00-7150840150597828204@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-27T10:00:00+01:00--3769407420618182583@leekduck-calendar
 DESCRIPTION:Pokémon GO Tour returns to celebrate the Alola region from Po
  kémon Sun\, Pokémon Moon\, Pokémon Ultra Sun\, and Pokémon Ultra Moon.
   The global event includes free gameplay and an optional paid ticket.\n\nD
@@ -1560,8 +1560,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Daydream Destinations
 DTSTART;TZID=Europe/Brussels:20261201T100000
 DTEND;TZID=Europe/Brussels:20270301T100000
-DTSTAMP:20261209T194013Z
-UID:2026-12-01T10:00:00+01:00-8742051970266197539@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2026-12-01T10:00:00+01:00-8182725014288905534@leekduck-calendar
 DESCRIPTION:Welcome to Pokémon GO: Daydream Destinations!\n\nIn Pokémon 
  GO\, Seasons are periods of time that feature new events\, Pokémon debuts
  \, and surprises that all follow a certain theme. As the Seasons change\, 
@@ -1589,8 +1589,8 @@ SUMMARY:📅 Great League: Mega Edition\, Ultra League: Mega Edition\, Mas
  ream Destinations
 DTSTART;TZID=Europe/Brussels:20270223T220000
 DTEND;TZID=Europe/Brussels:20270302T220000
-DTSTAMP:20261209T194013Z
-UID:2027-02-23T22:00:00+01:00--2767600593003258693@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-02-23T22:00:00+01:00--894074057569478737@leekduck-calendar
 DESCRIPTION:The Great League: Mega Edition\, Ultra League: Mega Edition\, 
  Master League: Mega Edition\, and Mega Catch Cup: Great League Edition wil
  l run from February 23\, 2027\, at 1:00 p.m. to March 2\, 2027\, at 1:00 p
@@ -1623,8 +1623,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Minior Showers: Eta Aquariids 2027
 DTSTART;TZID=Europe/Brussels:20270503T170000
 DTEND;TZID=Europe/Brussels:20270508T235900
-DTSTAMP:20261209T194013Z
-UID:2027-05-03T17:00:00+02:00-7343704782660817345@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-05-03T17:00:00+02:00--5815545376370081922@leekduck-calendar
 DESCRIPTION:Explore by starlight during the Eta Aquariids meteor shower fo
  r a chance to encounter Minior in Pokémon GO!\n\nThis Minior Shower runs 
  fromMay 3\, 2027 at 5:00 p.m.toMay 8\, 2027 at 11:59 p.m. local time.\n\nM
@@ -1648,8 +1648,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Minior Showers: Southern Delta Aquariids 2027
 DTSTART;TZID=Europe/Brussels:20270728T170000
 DTEND;TZID=Europe/Brussels:20270802T235900
-DTSTAMP:20261209T194013Z
-UID:2027-07-28T17:00:00+02:00-5137311793648913287@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-07-28T17:00:00+02:00-3465956328418002588@leekduck-calendar
 DESCRIPTION:Explore by starlight during the Southern Delta Aquariids meteo
  r shower for a chance to encounter Minior in Pokémon GO!\n\nThis Minior S
  hower runs fromJuly 28\, 2027 at 5:00 p.m.toAugust 2\, 2027 at 11:59 p.m. 
@@ -1675,8 +1675,8 @@ BEGIN:VEVENT
 SUMMARY:📅 Minior Showers: Perseids 2027
 DTSTART;TZID=Europe/Brussels:20270810T170000
 DTEND;TZID=Europe/Brussels:20270815T235900
-DTSTAMP:20261209T194013Z
-UID:2027-08-10T17:00:00+02:00-5226547110373211174@leekduck-calendar
+DTSTAMP:20261210T213654Z
+UID:2027-08-10T17:00:00+02:00--9072636737749893259@leekduck-calendar
 DESCRIPTION:Explore by starlight during the Perseids meteor shower for a c
  hance to encounter Minior in Pokémon GO!\n\nThis Minior Shower runs fromA
  ugust 10\, 2027 at 5:00 p.m.toAugust 15\, 2027 at 11:59 p.m. local time.\n
